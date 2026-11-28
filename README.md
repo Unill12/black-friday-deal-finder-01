@@ -1,8 +1,10 @@
 # Friday Radar — Black Friday & Cyber Monday deal finder
 
-![Deals](https://img.shields.io/badge/deals-37-22c55e)
-![Checked](https://img.shields.io/badge/checked-2026--11--28-ffb020)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Unill12/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Unill12/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
+Built for the [make.fun bounty “Build the best real Black Friday deal finder”](https://make.fun/bounty/black-friday-deal-finder-01) ($250, top 20).
 
 **About:** Friday Radar is a static deal-finder site for Black Friday & Cyber Monday 2026. It lists 37 real deals across Audio, TVs, Computing, Gaming, Smart home and Home & Kitchen — every price checked by hand on 28 Nov 2026 (10:30 WIB) in a deals source that names the store (9to5Toys, PC Guide, CNN Underscored, The Gadgeteer, AppleInsider and others). Each deal shows its product, store, store link, sale price, usual price, discount, $ saved, when it was checked and where it was read — plus an honest verdict on whether it is really a deal: **NEW LOW** (lowest price tracked), **STRONG DEAL**, **ROUTINE SALE**, or **INFLATED** (headline discount built on a reference price above the real street price). The board also compares the same product across stores, so you can see who is actually cheapest.
 
